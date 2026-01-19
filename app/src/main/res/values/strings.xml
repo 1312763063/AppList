@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">getAppList</string>
+    <string name="app_title">AppList导出工具</string>
+    <string name="btn_export">导出 AppList</string>
+    <string name="permission_storage_denied">需要存储权限才能保存文件</string>
+    <string name="export_success">✅ 导出成功：%s</string>
+    <string name="export_failed">❌ 导出失败：%s</string>
+    <string name="fileName" tools:ignore="TypographyDashes,Typos">-EE1-Software list--EE1-C配置-俄语版</string>
+</resources>
