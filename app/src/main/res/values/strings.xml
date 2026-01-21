@@ -6,4 +6,13 @@
     <string name="export_success">✅ 导出成功：%s</string>
     <string name="export_failed">❌ 导出失败：%s</string>
     <string name="fileName" tools:ignore="TypographyDashes,Typos">-EE1-Software list--EE1-C配置-俄语版</string>
+    <string name="dialog_title">输入项目名称</string>
+    <string name="dialog_positive">确定</string>
+    <string name="dialog_negative">取消</string>
+    <string name="project_name_empty">项目名称不能为空</string>
+    <string name="status_preparing">正在准备…</string>
+    <string name="status_export_success">✅ 导出成功！文件已保存至 Downloads</string>
+    <string name="status_export_failed_unknown">❌ 导出失败：未知错误</string>
+    <string name="file_saved_toast">文件已保存至 Downloads</string>
+    <string name="edit_hint">例如：KO5</string>
 </resources>

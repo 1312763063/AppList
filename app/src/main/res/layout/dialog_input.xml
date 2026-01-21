@@ -9,7 +9,7 @@
         android:id="@+id/editTextProjectName"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="例如：KO5"
+        android:hint="@string/edit_hint"
         android:minHeight="48dp"
         android:inputType="text" />
 
